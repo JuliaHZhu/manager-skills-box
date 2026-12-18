@@ -49,6 +49,7 @@ AI Agent 工作空间管理的分层工具箱 — 文件追踪、代码分析、
 | **piling-on-detector** | -- | 检测"故意堆积"：多个主张打包，驳倒一个就当全驳倒。源自丹尼特《直觉泵》Ch9。 | Daniel Dennett |
 | **reductio-ad-absurdum** | -- | 接受前提，推到荒谬，检验矛盾。源自丹尼特《直觉泵》Ch2。 | Daniel Dennett |
 | **descartes-method** | -- | 系统性怀疑、第一原理推导与演绎建构。笛卡尔方法论五工具。 | 勒内·笛卡尔 |
+| **sihua-quadrant** | -- | 四化象限动力结构分析：禄（能量来源）、权（力量结构）、科（操作姿势）、忌（代价产出）。同一现象的四个模糊侧面。 | 紫微斗数四化框架 |
 | **mediation-model-designer** | -- | 设计简单、并行、串行及多分类中介模型。从理论假设到统计方程与PROCESS模型选择。 | Hayes (2022) |
 | **indirect-effect-inference** | -- | Bootstrap / Monte Carlo 间接效应推断。取代过时的Sobel检验与因果步骤法。 | Hayes (2022) |
 | **moderation-prober** | -- | pick-a-point / Johnson–Neyman 交互探测。含条件效应可视化与简单斜率图。 | Hayes (2022) |
@@ -302,6 +303,11 @@ AI Agent 工作空间管理的分层工具箱 — 文件追踪、代码分析、
 | **collective-leadership-decision** | -- | 集体领导决策机制：民主决策+权威管理、委员会+首长负责制、从贤不从众、纪要注明异见。 | 华为管理手册（5版）— 经营哲学 |
 | **expectation-management-incentive** | -- | 期望值管理与激励设计：目标挑战性70-80%完成率、获取分享制差异化分配、TUP递延递增激励。 | 华为管理手册（5版）— 经营哲学 |
 | **uncertainty-management-strategist** | -- | 不确定性管理策略：多路径多梯次饱和攻击、确定性与不确定性业务差异化组织、以核心竞争力驾驭不确定性。 | 华为管理手册（5版）— 经营哲学 |
+| **strategic-intelligence-estimate** | -- | 战略情报评估：三层分类（战略/部门/战术）、实力与意图分离分析、司令官估计方法论。 | 高金虎 — 《美国战略情报与决策体制研究》 |
+| **intelligence-decision-mechanism-designer** | -- | 情报-决策机制设计：四大形成动因分析、三层地位确立（行政/法律/核心职能）。 | 高金虎 — 《美国战略情报与决策体制研究》 |
+| **nsc-policy-hill-operator** | -- | NSC政策山操作：三段式决策流程（部门起草→计划委员会审查→总统决策）、行动协调委员会执行监督。 | 高金虎 — 《美国战略情报与决策体制研究》 |
+| **intelligence-decision-relationship-diagnoser** | -- | 情报-决策关系诊断：四阶段演变模型、三大影响因素、四大改善途径。 | 高金虎 — 《美国战略情报与决策体制研究》 |
+| **grand-strategy-intelligence-governor** | -- | 大战略情报统摄：战略统摄情报工作、决策机制设计、人才双轨模型。 | 高金虎 — 《美国战略情报与决策体制研究》 |
 
 ## 快速上手
 
